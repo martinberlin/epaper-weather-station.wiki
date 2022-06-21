@@ -1,1 +1,1 @@
-Designed by FASANI Corporation | Barcelona | [www.fasani.de](https://fasani.de)
+Rev. 1.0 | Designed by FASANI Corporation | Barcelona | [www.fasani.de](https://fasani.de)
