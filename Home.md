@@ -9,4 +9,6 @@ So far there is no case since this project is on it's initial experimentation ph
 
 Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf
 
-### [https://twitter.com/martinfasani/status/1538215535007223814](Short video demo)
+### Additional demos 
+
+[https://twitter.com/martinfasani/status/1538215535007223814](Short video demo)
