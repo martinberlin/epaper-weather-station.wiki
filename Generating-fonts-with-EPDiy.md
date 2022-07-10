@@ -5,6 +5,8 @@ In order to make C font headers from TTF fonts, you need to use the python scrip
 The example line to make a font:
 
 ```
+python fontconvert.py name_of_C_variable size /path/to/font.ttf>/destination/filename.h
+
 python fontconvert.py ubuntu_l_80 80 /usr/share/fonts/truetype/ubuntu/Ubuntu-L.ttf>/home/martin/esp/projects/epaper-weather-station/components/big-fonts/e_ubuntu_l_80.h
 ```
 
@@ -20,9 +22,8 @@ intervals = [
     (32, 126),
     # Only 0-9 and :
     (48, 58), 
-    # ° symbol: Does not work for me
+    # ° degree symbol: Does not work for me
     (247, 248)
-    #(160, 255),
     # punctuation
     #(0x2010, 0x205F),
 ]
