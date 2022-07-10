@@ -27,3 +27,7 @@ intervals = [
     #(0x2010, 0x205F),
 ]
 ```
+
+Ubuntu Light 80 for the day of week and 120 bold generated for the hour:minutes
+
+![Ubuntu Light 80](https://user-images.githubusercontent.com/2692928/178134175-91639a8b-eedb-4219-aa6b-760a640e0ce1.jpeg)
