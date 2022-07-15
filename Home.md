@@ -29,3 +29,5 @@ Cables are routed RX->RX need to be crossed
 ⬜ 3.7 to 5V step-up
 
 ⬜ Step-up enable pin
+
+❌ No PCB antenna till next revision. First 15 PCB's have only a 2mm antenna connector 
