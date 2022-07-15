@@ -12,3 +12,15 @@ So far there is no case since this project is on it's initial experimentation ph
 Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf
 
 ### [Short video demo](https://twitter.com/martinfasani/status/1538215535007223814)
+
+### [PCB Cinwrite v1.0](https://twitter.com/martinfasani/status/1547912295010840576)
+
+V1.0 checklist
+
+✅ USB to CP2102
+❌ CP2102 to ESP32S3
+Cables are routed RX->RX need to be crossed
+✅ esp32S3 to IT8951 SPI communication
+✅ DS3231 I2C communication
+⬜ 3.7 to 5V step-up
+⬜ Step-up enable pin
