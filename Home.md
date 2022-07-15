@@ -18,9 +18,14 @@ Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic
 V1.0 checklist
 
 ✅ USB to CP2102
-❌ CP2102 to ESP32S3
+
+❌ CP2102 to ESP32S3. 
 Cables are routed RX->RX need to be crossed
+
 ✅ esp32S3 to IT8951 SPI communication
+
 ✅ DS3231 I2C communication
+
 ⬜ 3.7 to 5V step-up
+
 ⬜ Step-up enable pin
