@@ -39,8 +39,8 @@ Cables are routed RX->RX need to be crossed. PCB is going to be delivered repair
 
 ## How it will fit the bill
 
-- 35 to 60 USD.  9.7" 1200*825 ED097OC4, ED097OC1 or ED097TC2 (Any 9.7" 33 pin, 8 bit parallel epaper will work)
-- 30 USD the last unit of Cinwrite PCB (This repository and PCB)
+- 35 to 60 USD.  9.7" 1200*825 ED097OC4, ED097OC1 or ED097TC2 (Any [9.7" 33 pin](https://github.com/vroland/epdiy), 8 bit parallel epaper will work)
+- 30 USD the last unit of [Cinwrite PCB](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers) (This repository and PCB)
 - 55 USD plus shipping, the [Cinread PCB sold by Good-Display](https://www.good-display.com/product/425.html)
 
 In total about 120 USD in the cheapest case and up to 150 USD in case the Epaper display is of more quality.
