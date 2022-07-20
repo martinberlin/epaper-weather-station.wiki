@@ -16,9 +16,9 @@ This is how it looks with the [Cinwrite PCB](https://www.tindie.com/products/fas
 
 Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf
 
-### [📷 Short video demo](https://twitter.com/martinfasani/status/1538215535007223814)
+### [📷 Short video demo](https://www.youtube.com/watch?v=aV3T7aiyidA)
 
-### [PCB Cinwrite v1.0](https://twitter.com/martinfasani/status/1547912295010840576)
+### [📷 PCB Cinwrite v1.0 on Twitter](https://twitter.com/martinfasani/status/1547912295010840576)
 
 ## Revision V1.0 checklist
 
