@@ -16,11 +16,11 @@ This is how it looks with the [Cinwrite PCB](https://www.tindie.com/products/fas
 
 Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf
 
-### [Short video demo](https://twitter.com/martinfasani/status/1538215535007223814)
+### [📷 Short video demo](https://twitter.com/martinfasani/status/1538215535007223814)
 
 ### [PCB Cinwrite v1.0](https://twitter.com/martinfasani/status/1547912295010840576)
 
-V1.0 checklist
+## Revision V1.0 checklist
 
 ✅ USB to CP2102
 
@@ -36,3 +36,11 @@ Cables are routed RX->RX need to be crossed. PCB is going to be delivered repair
 ✅ Step-up enable pin. We need to add a VIN cutout, to completely unplug the Cinread board below. **Pending for Rev 1.1**
 
 ❌ No PCB antenna till next revision. First 15 PCB's have only a 2mm antenna connector 
+
+## How it will fit the bill
+
+- 35 to 60 USD.  9.7" 1200*825 ED097OC4, ED097OC1 or ED097TC2 (Any 9.7" 33 pin, 8 bit parallel epaper will work)
+- 30 USD the last unit of Cinwrite PCB (This repository and PCB)
+- 55 USD plus shipping, the [Cinread PCB sold by Good-Display](https://www.good-display.com/product/425.html)
+
+In total about 120 USD in the cheapest case and up to 150 USD in case the Epaper display is of more quality.
