@@ -4,10 +4,14 @@ Here you will find useful information on how-to-build-it. Also there will be a s
 
 ## How it looks like
 
-So far there is no case since this project is on it's initial experimentation phase. There is also just a breadboard, hand soldered, quick&dirty PCB:
+So far there is no case since this project is on it's initial experimentation phase. There is also just a breadboard, hand soldered, quick&dirty PCB prototype:
 ![it8951-HAT-PCB-prototype](https://user-images.githubusercontent.com/2692928/174766938-5dc0bdb7-b1f0-4b3a-92ba-a2a498ae8fe6.jpg)
 
 ![epaper-weather-station-blurred](https://user-images.githubusercontent.com/2692928/174765248-a73e6c50-6e04-450f-8496-265ebc25c480.jpg)
+
+This is how it looks with the [Cinwrite PCB](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers/):
+
+![CinwritePCB](https://user-images.githubusercontent.com/2692928/179917874-a1dce4ac-cc5c-4921-9070-abb8d0a83d43.JPG)
 
 Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf
 
@@ -19,15 +23,15 @@ V1.0 checklist
 
 ✅ USB to CP2102
 
-❌ CP2102 to ESP32S3. 
-Cables are routed RX->RX need to be crossed
+❌ CP2102 to ESP32S3. **FIX Pending for Rev 1.1**
+Cables are routed RX->RX need to be crossed. PCB is going to be delivered repaired and with 20 USD discount
 
 ✅ esp32S3 to IT8951 SPI communication
 
 ✅ DS3231 I2C communication
 
-⬜ 3.7 to 5V step-up
+✅ 3.7 to 5V step-up. Works correctly but current flows in the COIL even when the 5V enable pin is LOW.
 
-⬜ Step-up enable pin
+✅ Step-up enable pin. We need to add a VIN cutout, to completely unplug the Cinread board below. **Pending for Rev 1.1**
 
 ❌ No PCB antenna till next revision. First 15 PCB's have only a 2mm antenna connector 
