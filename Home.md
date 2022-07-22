@@ -20,6 +20,8 @@ Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic
 
 ### [📷 PCB Cinwrite v1.0 on Twitter](https://twitter.com/martinfasani/status/1547912295010840576)
 
+### [CINREAD PCB Schematics](https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic/IT8951-S3-HAT-Schematic.pdf)
+
 ## Revision V1.0 checklist
 
 ✅ USB to CP2102
