@@ -25,7 +25,7 @@ Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic
 ✅ USB to CP2102
 
 ❌ CP2102 to ESP32S3. **FIX Pending for Rev 1.1**
-Cables are routed RX->RX need to be crossed. PCB is going to be delivered repaired and with 20 USD discount
+Cables are routed RX->RX need to be crossed.
 
 ✅ esp32S3 to IT8951 SPI communication
 
@@ -33,11 +33,11 @@ Cables are routed RX->RX need to be crossed. PCB is going to be delivered repair
 
 ❌ 3.7 to 5V step-up. Works correctly but current flows in the COIL even when the 5V enable pin is LOW. It needs a AP22802 (JLCPCB C211404) or similar to cut-off power completely when not used
 
-✅ Step-up enable pin. We need to add a VIN cutout, to completely unplug the Cinread board below. **Pending for Rev 1.1**
+✅ Step-up enable pin. We need to add a VIN cutout, to completely unplug the Cinread board below.**FIX Pending for Rev 1.1**
 
 ❌ No PCB antenna till next revision. First 15 PCB's have only a 2mm antenna connector 
 
-❌ STAT pin of TPS2113 should provide a high/low IO5 state when it's powered by battery or USB. At the moment IO5 is always low, no matter what power source is being used.
+❌ STAT pin of TPS2113 should provide a high/low IO5 state when it's powered by battery or USB. **FIX Pending for Rev 1.1**
 
 ## How it will fit the bill
 
