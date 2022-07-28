@@ -26,6 +26,8 @@ Schematics: https://github.com/martinberlin/H-cinread-it8951/blob/main/Schematic
 
 ✅ USB to CP2102
 
+❌ I2C connector that goes to IT8951 has GND and SDA swapped. From down to top this is the right order: GND, SCL, SDA 
+
 ❌ CP2102 to ESP32S3. **FIX Pending for Rev 1.1**
 Cables are routed RX->RX need to be crossed.
 
