@@ -46,5 +46,7 @@ Cables are routed RX->RX need to be crossed.
 ## How it will fit the bill
 
 - 35 to 60 USD.  9.7" 1200*825 ED097OC4, ED097OC1 or ED097TC2 (Any [9.7" 33 pin](https://github.com/vroland/epdiy), 8 bit parallel epaper will work)
-- 45 USD the [Cinwrite PCB](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers) (This repository and PCB)
+- 49 USD the [Cinwrite PCB](https://www.tindie.com/products/fasani/cinread-it8951-hat-for-parallel-epapers) (This repository and PCB)
 - 55 USD plus shipping, the [Cinread PCB sold by Good-Display](https://www.good-display.com/product/425.html)
+
+If you are interested in a PCB that is aimed more into the 30 USD range we have an idea to make an S2 version, please check [Issue #1](https://github.com/martinberlin/H-cinread-it8951) on the hardware repository and add your thumbs up or feedback to show interest. Thank you very much for participating in the creation of an open source hardware!
