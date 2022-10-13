@@ -123,5 +123,10 @@ render.printf(text_buffer); // char [] text_buffer = "My text";
 This is the result of the 1200*825 epaper display printed with chinese day of the week, month and temperature levels.
 ![epaper-station-in-chinese](https://user-images.githubusercontent.com/2692928/195693933-b05d0e5f-217f-4f8e-b2bf-c2241e3c74da.jpeg)
 
+[Short bad quality twitter video](https://twitter.com/martinfasani/status/1580492249678647296)
+And just to make my point: This is no magic, it takes time to draw like this, and it will spend a bit more battery. But it solves a great problem with a doable solution, using vector fonts and free tools. Of course you can hide the drawing and show it all together, that's doable, but still will take it's time. 
+
 I hope you enjoyed this explanation and you add a ★ to our repository.
-This is open source, both the PCB controller and the code, so you can use it whenever you want in any project you desire. 
+This is open source, both the PCB controller and the code, so you can use it whenever you want in any project you desire.
+
+Credits: TakkaO https://github.com/takkaO/openFontRender
