@@ -67,7 +67,7 @@ Note I added that on a subdirectory since I want to add my own CMakeFiles to inc
 And then you will have it available if you **REQUIRE** it in your CMakeFiles for your program. 
 Note that I barely touched Takkao files I limited myself just to add the required CMakeFiles with his C files and pointing where the Includes are. Please check the Espressif build system for more details since that highly exceeds what I want to address in this short document.
 
-Then you have already OpenFontRender available as an IDF Component. Now we should also pass the TTF file into an Open Font Render readable C binary. And for that there is tool ready to use, just browser in the newly installed component to the folder:
+Then you have already OpenFontRender available as an IDF Component. Now we should also pass the TTF file into an Open Font Render readable C binary. And for that there is tool ready to use, just browse in the newly installed component to the folder:
 
 components/OpenFontRender/upstream/tools/ttf2bin
 
