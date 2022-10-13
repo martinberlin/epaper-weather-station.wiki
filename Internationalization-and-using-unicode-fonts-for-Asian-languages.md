@@ -71,10 +71,10 @@ Then you have already OpenFontRender available as an IDF Component. Now we shoul
 
 components/OpenFontRender/upstream/tools/ttf2bin
 
-And there copy that subset TTF font and name it whoeveryouwant.ttf
+And there copy that subset TTF font and name it whateveryouwant.ttf
 So now we are going to use Takkao tool to convert it on a readable by C file: 
 
-**python ttf2bin.py whoeveryouwant.ttf**
+**python ttf2bin.py whateveryouwant.ttf**
 
 And that will generate a binaryttf.h file that in this case is 85 Kb and not 24 megas since there is just a few fonts to process. Of course you need to copy this file wherever CMake reaches it to include it on your program. I use also a components/big-fonts where I place all my fonts that I want to use, so I leave it there along with the translations file so you have it separate of your program. 
 
@@ -117,7 +117,7 @@ To draw you simply use it like any other GFX:
 ```C
 render.setFontSize(120); // Yes font size is generated on-the-fly
 render.setCursor(x, y);
-render.printf(text_buffer); // char [] text_buffer = "My text";
+render.printf(text_buffer); // char text_buffer[] = "My text";
 ```
 
 This is the result of the 1200*825 epaper display printed with chinese day of the week, month and temperature levels.
