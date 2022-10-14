@@ -34,7 +34,7 @@ So there comes this critical point, when you have the right window, at almost fu
 
 ### Unicode comes to the rescue
 
-And here comes the thing. Font Forge, won't let you search by the character itself, let's say **日** which is sunday?
+And here comes the thing. Font Forge, won't let you search by the character itself, let's say **日** which is sunday...
 How the hell I can search for that in 20 pages that have hundreds of drawings which all look similar, but they are really not?
 Well it comes that Font Forge has a tool to find a Glyph by their Unicode number. Which you will need to get online or with whatever means you have at hand. For example:
 
