@@ -53,11 +53,11 @@ For that it comes really handy to figure out what Glyphs you need to use and mak
 Then you have to repeat this search and lookup assigning your fonts, also copying from master font, to your subset on the left the ones you want. BUT Where?
 And here comes the trick: To the known western alphabet you won't use. Maybe there is a trick to do it in the actual unicode, who knows, but what I know well is that no MCU unless you use a full legged Linux will hold the 24 Megabytes that is Noto font converted to binary. So YES, I'm sorry but need to extract a subset of the font if you want to use it in your small RAM MCU chip.
 
-So like this, in my case I won't use a-z and I also have a german keyboard so I can use ÄÖÜ and so which are there and can just copy that selected fonts for the days of the week, month names, and others I want in there. And then I can just use that in my translation C file, check this:
+Doing it like this, in my case won't use a-z and having a german keyboard also ÄÖÜ could be used meaning you can just copy that selected fonts for the days of the week, month names, and others want in their places (Adapt this to your own keyboard). And then you can just use that in your translation C file, check this:
 
 ![chinese translation](https://user-images.githubusercontent.com/2692928/195699103-fafff90c-cf0d-46f7-8219-b2a5f06b6e83.png)
 
-So when the program reads one of those, like for example **[** it will replace it for **星** and so on, making it render the chinese font that I selected. 
+When the program reads one of those, like for example **[** it will replace it for **星** and so on, making it render the chinese font that I selected. 
 But for that first we need to add the Open Font Render as a component, which I did in Espressif IDF, [making a fork of the original Open Font Render repository](https://github.com/martinberlin/OpenFontRender-idf) and adding it as a git submodule:
 
     git submodule add https://github.com/martinberlin/OpenFontRender-idf.git components/OpenFontRender/upstream
@@ -78,7 +78,7 @@ So now we are going to use Takkao tool to convert it on a readable by C file:
 
 And that will generate a binaryttf.h file that in this case is 85 Kb and not 24 megas since there is just a few fonts to process. Of course you need to copy this file wherever CMake reaches it to include it on your program. I use also a components/big-fonts where I place all my fonts that I want to use, so I leave it there along with the translations file so you have it separate of your program. 
 
-So that's it, now we have the component installed, and also our Font generated which we mapped somewhere in a text file where a is equal X and so on, let's draw it for gods sake.
+That's it, now we have the component installed, and also our Font generated which we mapped somewhere in a text file where a is equal X and so on, let's draw it for gods sake.
 So like any other component or library we will include it and instantiate it:
 
 ```C
